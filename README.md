@@ -1,5 +1,7 @@
 # 无人机自主导航系统
 
+## 动态避障工作空间现已开源 [https://github.com/MGod-monkey/catkin_ws_dyn](https://github.com/MGod-monkey/catkin_ws_dyn)
+
 一个基于 ROS 的无人机自主导航可视化系统，集成 RViz 3D 显示、实时数据监控和动态障碍物跟踪功能。
 
 ## ✨ 主要功能
